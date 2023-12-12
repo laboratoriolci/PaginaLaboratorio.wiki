@@ -1,6 +1,8 @@
 # Fabricación de circuitos impresos
 
-[Método químico](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/PCB/_edit)
+
+
+[Método químico](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/PCB/_edit)      
 [Método mecánico](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/PCB/_edit)
 
 
