@@ -51,3 +51,14 @@ puede utilizarse también para hacer agujeros más grandes que los tamaños de m
 especificados previamente (para hacer esto, el agujero debe figurar no como un agujero, sino
 como borde.
 
+**Recomendaciones generales:**
+* Aunque el laboratorio especifica que puede realizar pistas de 12mils, y en algunos casos
+puede llegar a 10mils. Se recomienda hacer pistas en lo posible mas anchas, por ejemplo
+20mils. En caso de que se necesite llegar a un integrado con pistas mas finitas o mas juntas,
+es posible hacerlo, pero si el diseño lo permite es conveniente hacerlas mas anchas al
+alejarse del footprint del integrado.
+* También es recomendable configurar las zonas de relleno para que dejen un margen
+cómodo, esto evita corto circuitos molestos para reparar.
+* Agregar texto legible en ambas caras del circuito evita errores de dibujos invertidos, ya que
+el texto debería leerse bien en el momento de la fabricación.
+
