@@ -1,7 +1,7 @@
 Equipamiento del Laboratorio:
 
 * Router CNC, LPKF PROTOMAT 91s
-* [Microscopio estereoscópico Mantis](https://github.com/laboratoriolci/PaginaLaboratorio/blob/main/Extras/Imagenes/LogoLCI-FIUBA.png) 
+* [Microscopio estereoscópico Mantis](https://github.com/laboratoriolci/PaginaLaboratorio/blob/main/Extras/EquiposDelLaboratorio/Mantis/Mantis-Family-Brochure-v3.2-Spanish%2C-Latin-American.pdf) 
 * Horno de soldadura infrarroja
 * Estación de rework por aire caliente SD3000
 * Desoldador eléctrico
