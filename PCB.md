@@ -1,6 +1,6 @@
 # Fabricación de circuitos impresos
 
-
+Actualmente el laboratorio tiene la posibilidad de fabricar circuitos impresos utilizando los siguientes métodos
 
 [Método químico](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/En-desarrollo-...)      
 [Método mecánico](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/En-desarrollo-...)
