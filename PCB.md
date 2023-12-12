@@ -1,12 +1,26 @@
 # Fabricación de circuitos impresos
 
-Metodo químico y mecánico (milling)
+Método químico y mecánico (milling)
 
 
-Espeficicaciones:
+# ¿Como mandar a fabricar una placa?
+Envíe un mail con el pedido de fabricación, o consulta a:
+*  laboratoriolci@gmail.com
+
+
+
+
+
+# Especificaciones
 
 El tamaño máximo de placa que se puede hacer es de 29cm x 19cm. Los materiales utilizados son
 en simple faz FR2 y en doble faz FR4.
+
+**IMPORTANTE**
+Para circuitos doble faz: En el caso que se desee encargar una placa
+doble faz, se debe tener en cuenta que el laboratorio no cuenta con el proceso de PTH
+(Plated Through Hole). Para pasar de bottom a top, utilizar una vía (que deberá ser rellenada
+con algún metal) y no los terminales de los componentes.
 
 Pistas (tamaños máximos):
 
@@ -28,3 +42,4 @@ Mecha de corte: Para realizar el corte de la placa, se utiliza una mecha de 2,4 
 puede utilizarse también para hacer agujeros más grandes que los tamaños de mecha
 especificados previamente (para hacer esto, el agujero debe figurar no como un agujero, sino
 como borde.
+
