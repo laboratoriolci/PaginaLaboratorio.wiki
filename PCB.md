@@ -5,7 +5,7 @@ Actualmente el laboratorio tiene la posibilidad de fabricar circuitos impresos u
 [Método químico](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/En-desarrollo-...)      
 [Método mecánico](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/En-desarrollo-...)
 
-Por el momento no disponemos de máscara antisoldante.
+Por el momento no disponemos de PTH, máscara antisoldante, ni serigrafía de componentes
 
 
 
