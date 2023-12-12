@@ -11,6 +11,8 @@
 Envíe un mail con el pedido de fabricación, o consulta a:
 *  laboratoriolci@gmail.com
 
+Definir si tiene una preferencia por el método químico o el método milling (más rápido). Consulte disponibilidad de los mismos 
+
 Adjuntar los siguientes archivos:
 
 * Gerber del bottom.
