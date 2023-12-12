@@ -1,5 +1,5 @@
 # Bienvenidos a la WIKI del LCI !! 
-![LOGO LCI-FIUBA](https://github.com/laboratoriolci/PaginaLaboratorio/blob/main/LogoLCI-FIUBA.png)
+![LOGO LCI-FIUBA](https://github.com/laboratoriolci/PaginaLaboratorio/blob/main/Extras/Imagenes/LogoLCI-FIUBA.png)
 
 ***
 
