@@ -24,7 +24,7 @@ Adjuntar los siguientes archivos:
 En NEGATIVO se invierten los colores. Las zonas con cobre deberían verse de color
 blanco y las zonas sin cobre de color negro.
 
-Recibirá una respuesta con la cotización de la fabricación.
+Recibirá una respuesta con la cotización del trabajo.
 
 # Especificaciones
 
