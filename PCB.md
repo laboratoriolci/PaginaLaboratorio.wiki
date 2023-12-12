@@ -39,6 +39,7 @@ doble faz, se debe tener en cuenta que el laboratorio no cuenta con el proceso d
 (Plated Through Hole). Para pasar de bottom a top, utilizar una vía (que deberá ser rellenada
 con algún metal) y no los terminales de los componentes.
 
+
 Pistas (tamaños máximos):
 
 * 12 mils de ancho de pista.
