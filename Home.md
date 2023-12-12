@@ -2,4 +2,4 @@
 **Facultad de Ingeniería **
 **Universidad de Buenos Aires**
 
-# [VISITAR EL WIKI DEL LABORATORIO !!!](https://github.com/laboratoriolci/PaginaLaboratorio/wiki)
+[Fabricación de circuitos impresos](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/PCB)
