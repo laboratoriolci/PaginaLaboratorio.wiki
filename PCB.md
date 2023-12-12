@@ -17,7 +17,8 @@ Adjuntar los siguientes archivos:
 
 * Gerber del bottom.
 * Gerber del top (en el caso que sea doble faz).
-* Drill
+* Gerber del edge cut.
+* Drill file
 * PDF o PS del bottom en negativo.
 * PDF o PS del top en negativo (en el caso que sea doble faz).
 En NEGATIVO se invierten los colores. Las zonas con cobre deberían verse de color
