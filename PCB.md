@@ -7,7 +7,15 @@ Método químico y mecánico (milling)
 Envíe un mail con el pedido de fabricación, o consulta a:
 *  laboratoriolci@gmail.com
 
+Adjuntar los siguientes archivos:
 
+* Gerber del bottom.
+* Gerber del top (en el caso que sea doble faz).
+* Drill
+* PDF o PS del bottom en negativo.
+* PDF o PS del top en negativo (en el caso que sea doble faz).
+En NEGATIVO se invierten los colores. Las zonas con cobre deberían verse de color
+blanco y las zonas sin cobre de color negro.
 
 
 
