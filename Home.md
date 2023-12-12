@@ -1,4 +1,4 @@
-# Bienvenidos a la WIKI del Laboratorio de Circuitos Impresos !! 
+# Bienvenidos a la WIKI del LCI !! 
 
 ***
 
