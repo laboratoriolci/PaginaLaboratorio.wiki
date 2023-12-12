@@ -4,6 +4,6 @@
 ***
 
 ## [Fabricación de circuitos impresos](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/PCB)
-## [Otros servicios](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/PCB)
-## [Equipamiento disponible - solicitar acceso para su uso](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/PCB)
-## [Proyectos del Laboratorio](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/PCB)
+## [Otros servicios](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/En-desarrollo-...)
+## [Equipamiento disponible - solicitar acceso para su uso](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/En-desarrollo-...)
+## [Proyectos del Laboratorio](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/En-desarrollo-...)
