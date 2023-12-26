@@ -5,7 +5,7 @@ Actualmente el laboratorio tiene la posibilidad de fabricar circuitos impresos u
 [Método químico](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/En-desarrollo-...)      
 [Método mecánico](https://github.com/laboratoriolci/PaginaLaboratorio/wiki/En-desarrollo-...)
 
-Por el momento no disponemos de PTH, máscara antisoldante, ni serigrafía de componentes
+Por el momento no disponemos de PTH,ni serigrafía de componentes
 
 
 
@@ -13,7 +13,7 @@ Por el momento no disponemos de PTH, máscara antisoldante, ni serigrafía de co
 Envíe un mail con el pedido de fabricación, o consulta a:
 *  laboratoriolci@gmail.com
 
-Definir si tiene una preferencia por el método químico o el método milling (más rápido). Consultar por disponibilidad de los mismos.
+Definir si tiene una preferencia por el método químico o el método mecánico (más rápido). Consultar por disponibilidad de los mismos.
 
 Adjuntar los siguientes archivos:
 
@@ -26,12 +26,16 @@ Adjuntar los siguientes archivos:
 En NEGATIVO se invierten los colores. Las zonas con cobre deberían verse de color
 blanco y las zonas sin cobre de color negro.
 
+En caso de solicitar el agregado de Solder Mask (Mascara Antisoldante) al PCB se deberan adjuntar tambien los archivos:
+*B_Mask.gbr [GERBER]
++F_Mask.gbr [GERBER] (Si el PCB es doble faz)
+
 Recibirá una respuesta con la cotización del trabajo.
 
 # Especificaciones
 
-El tamaño máximo de placa que se puede hacer es de 29cm x 19cm. Los materiales utilizados son
-en simple faz FR2 y en doble faz FR4.
+El tamaño máximo de placa que se puede hacer es de 29cm x 19cm. 
+Los materiales utilizados son en simple faz FR2/FR4 y en doble faz FR4.
 
 **IMPORTANTE**
 Para circuitos doble faz: En el caso que se desee encargar una placa
@@ -49,12 +53,14 @@ Pistas (tamaños máximos):
 
 Agujeros:
 Se cuenta con los siguientes tamaños de mechas para realizar los agujeros en la placa:
-* 0,7mm.
-* 0,8mm.
+* 0,7mm
+* 0,8mm
 * 1mm
-* 1,1mm.
+* 1,1mm
+* 1,2mm
+* 1,4mm
 * 1,3mm
-* 3mm.
+* 3mm
 
 Mecha de corte: Para realizar el corte de la placa, se utiliza una mecha de 2,4 mm, la cual
 puede utilizarse también para hacer agujeros más grandes que los tamaños de mecha
